@@ -121,15 +121,11 @@ int main(void)
   MX_SDIO_SD_Init();
   MX_USART1_UART_Init();
   MX_USART2_UART_Init();
-#ifdef ENABLE_ETHERNET
   MX_LWIP_Init();
-#endif
   MX_USB_DEVICE_Init();
   MX_FATFS_Init();
   MX_CRC_Init();
-#ifdef ENABLE_USBHOST
   MX_USB_HOST_Init();
-#endif
   MX_SPI2_Init();
   /* USER CODE BEGIN 2 */
 
@@ -152,10 +148,8 @@ int main(void)
     MX_LWIP_Process();
 #endif
     /* USER CODE END WHILE */
-
-#ifdef ENABLE_USBHOST
     MX_USB_HOST_Process();
-#endif
+
     /* USER CODE BEGIN 3 */
   }
 

@@ -18,8 +18,6 @@
 /* USER CODE END Header */
 #include "fatfs.h"
 
-#include <stdio.h>
-
 uint8_t retSD;    /* Return value for SD */
 char SDPath[4];   /* SD logical drive path */
 FATFS SDFatFS;    /* File system object for SD logical drive */

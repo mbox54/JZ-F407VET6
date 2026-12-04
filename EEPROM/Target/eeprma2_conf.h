@@ -31,7 +31,7 @@ extern "C" {
 /* Global configuration ---------------------------------------------------*/
 #define M24256_I2C_ADDR    0xAAU
 #define M24M01_I2C_ADDR    0xACU
-#define M24C02_I2C_ADDR    0xA0U	// This is different to the MX Cube Default
+#define M24C02_I2C_ADDR    0xA8U
 #define M95M04_SPI_ADDR    0xCCU
 #define M95256_SPI_ADDR    0xC9U
 #define M95040_SPI_ADDR    0xC6U

@@ -190,7 +190,7 @@ int32_t EEPRMA2_M24_ReadData(uint32_t Instance, uint8_t * const pData, const uin
  */
 int32_t EEPRMA2_M24_ReadPage(uint32_t Instance, uint8_t * const pData, const uint32_t TarAddr, const uint16_t Size)
 {
-  int32_t ret = BSP_ERROR_NO_INIT;
+  int32_t ret;
   EEPRMA2_M24MemorySizeLocator(Instance);
   
   if ((TarAddr + Size)> M24MemorySize)
@@ -297,7 +297,7 @@ int32_t EEPRMA2_M24_WriteData(uint32_t Instance, uint8_t * const pData, const ui
   */
 int32_t EEPRMA2_M24_WritePage(uint32_t Instance, uint8_t * pData, const uint32_t TarAddr, const uint16_t Size)
 {
-  int32_t ret = BSP_ERROR_NO_INIT;
+  int32_t ret;
   EEPRMA2_M24MemorySizeLocator(Instance);
   
   if ((TarAddr + Size)> M24MemorySize)
