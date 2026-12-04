@@ -1,4 +1,5 @@
 ## STM32F407VET6 Industrial Board
+Port project (from user art103) to CMake for VS Code STM32Cube extension
 ![](Docs/STM32F407VET6_Industrial_Board.jpg)
 
 I came across [this board](https://www.aliexpress.com/item/1005002760530120.html) on AliExpress and naively assumed it would have some software support!<br/>
